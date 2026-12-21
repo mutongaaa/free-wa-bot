@@ -1,9 +1,15 @@
 {
   "name": "free-wa-bot",
-  "scripts": { "start": "node index.js" },
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
     "@whiskeysockets/baileys": "latest",
-    "qrcode-terminal": "latest",
-    "axios": "latest"
+    "groq-sdk": "latest",
+    "@google/generative-ai": "latest",
+    "pino": "latest",
+    "qrcode-terminal": "latest"
   }
 }
