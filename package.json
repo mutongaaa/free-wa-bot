@@ -1,0 +1,9 @@
+{
+  "name": "free-wa-bot",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "qrcode-terminal": "latest",
+    "axios": "latest"
+  }
+}
