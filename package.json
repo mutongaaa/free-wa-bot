@@ -7,9 +7,8 @@
   },
   "dependencies": {
     "@whiskeysockets/baileys": "latest",
-    "groq-sdk": "latest",
-    "@google/generative-ai": "latest",
-    "pino": "latest",
-    "qrcode-terminal": "latest"
+    "express": "^4.18.2",
+    "qrcode-terminal": "^1.5.3",
+    "pino": "^1.0.0"
   }
 }
