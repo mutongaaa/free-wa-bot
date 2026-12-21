@@ -8,7 +8,6 @@
   "dependencies": {
     "@whiskeysockets/baileys": "latest",
     "express": "^4.18.2",
-    "qrcode-terminal": "^1.5.3",
-    "pino": "^1.0.0"
+    "pino": "^8.17.2"
   }
 }
